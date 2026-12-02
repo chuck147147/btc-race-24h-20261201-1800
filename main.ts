@@ -4,11 +4,11 @@ import { runBars, type BarsState, type Batch, type OrderInput } from './vendor/m
 // the regime; a shorter average confirms direction. Position size is capped at
 // one tenth of equity so a false regime change has limited effect.
 const FAST = 24;
-const SLOW = 60;
+const SLOW = 90;
 const ENTRY_BAND = 0.001;
 const STOP = 0.03;
-const MAX_HOLD = 360;
-const SIZE_BPS = 1000n;
+const MAX_HOLD = 240;
+const SIZE_BPS = 2000n;
 const MIN = 1_000_000n;
 
 let fast = 0;
